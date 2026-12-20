@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+build/
+dist/
+server.js
+coverage/
+
+# Environment & secrets
+.env*
+!.env.example
+
+# AI Studio / Antigravity / Editor internals
+.aistudio/
+.antigravity/
+.vscode/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
