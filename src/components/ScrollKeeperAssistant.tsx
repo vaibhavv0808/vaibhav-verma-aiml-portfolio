@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
+import { assetUrl } from '../utils/assetUrl';
 import { detectMobileDevice, resolveEmailContactTarget } from '../utils/contactLinks';
 import {
   buildFallbackResponse,
@@ -26,9 +27,9 @@ import {
 } from '../utils/scrollKeeper';
 import { SafeMarkdown } from './SafeMarkdown';
 
-const CHIBI_IDLE_SRC = '/assets/assistant/chibi-idle.png';
-const CHIBI_SCROLL_SRC = '/assets/assistant/chibi-scroll.png';
-const CHIBI_AVATAR_SRC = '/assets/assistant/chibi-avatar.png';
+const CHIBI_IDLE_SRC = assetUrl('/assets/assistant/chibi-idle.png');
+const CHIBI_SCROLL_SRC = assetUrl('/assets/assistant/chibi-scroll.png');
+const CHIBI_AVATAR_SRC = assetUrl('/assets/assistant/chibi-avatar.png');
 
 const GmailMiniIcon: React.FC<{ className?: string }> = ({ className = 'w-3.5 h-3.5' }) => (
   <svg

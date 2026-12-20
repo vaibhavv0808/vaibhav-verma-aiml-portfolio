@@ -20,6 +20,7 @@
 </p>
 
 <p>
+  <a href="https://vaibhavv0808.github.io/vaibhav-verma-aiml-portfolio/"><img src="https://img.shields.io/badge/Live_Demo-GitHub_Pages-FF7926?style=flat-square&logo=githubpages&logoColor=101010" alt="Live Demo" /></a>
   <a href="https://github.com/vaibhavv0808"><img src="https://img.shields.io/badge/GitHub-vaibhavv0808-1E1B18?style=flat-square&logo=github&logoColor=FF7926" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/vaibhav-verma-v0808"><img src="https://img.shields.io/badge/LinkedIn-vaibhav--verma--v0808-1E1B18?style=flat-square&logo=linkedin&logoColor=FF7926" alt="LinkedIn" /></a>
 </p>
@@ -34,7 +35,7 @@
 
 **Vaibhav Verma — AI & ML Portfolio** is a personal portfolio web application designed as an immersive Japanese scroll experience in obsidian black, ember orange, washi cream, and crimson accents. It presents Vaibhav's background, exploration areas, projects, technical foundations, education, catalogued credentials, creative interests, and an interactive Gemini-powered portfolio assistant.
 
-> **Live Portfolio URL:** Not yet deployed. Deploy approval is pending.
+> **Live Portfolio:** [vaibhavv0808.github.io/vaibhav-verma-aiml-portfolio](https://vaibhavv0808.github.io/vaibhav-verma-aiml-portfolio/) *(Deployed statically via GitHub Pages; The Scroll Keeper uses its built-in verified portfolio archive fallback when hosted without a Node/Gemini backend.)*
 
 ---
 

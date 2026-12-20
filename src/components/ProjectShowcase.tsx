@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ArrowUpRight, ChevronDown, ChevronUp, Hammer, Maximize2, X } from 'lucide-react';
 import { PORTFOLIO_DATA, ProjectItem } from '../data/portfolioData';
+import { assetUrl } from '../utils/assetUrl';
 import { RevealBlock } from './RevealBlock';
 
 const ScreenshotOverlay: React.FC<{
@@ -56,7 +57,7 @@ const ScreenshotOverlay: React.FC<{
 
         <div className="overflow-hidden border border-[#382A20] bg-[#0B0C0E]">
           <img
-            src={project.screenshotPath}
+            src={assetUrl(project.screenshotPath)}
             alt={project.screenshotAlt || project.title}
             referrerPolicy="no-referrer"
             className="w-full max-h-[78vh] object-contain mx-auto"
@@ -102,7 +103,7 @@ const ProjectCard: React.FC<{
               className="relative w-full h-full block cursor-pointer focus-visible:outline-offset-[-3px]"
             >
               <img
-                src={project.screenshotPath}
+                src={assetUrl(project.screenshotPath)}
                 alt={project.screenshotAlt || project.title}
                 loading="lazy"
                 referrerPolicy="no-referrer"

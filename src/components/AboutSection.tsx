@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { PORTFOLIO_DATA } from '../data/portfolioData';
+import { assetUrl } from '../utils/assetUrl';
 import { RevealBlock } from './RevealBlock';
 
 export const AboutSection: React.FC = () => {
@@ -29,7 +30,7 @@ export const AboutSection: React.FC = () => {
               <div className="relative aspect-square w-full overflow-hidden rounded-[4px] border border-[#382A20]/60 bg-[#161412]">
                 {!imgError ? (
                   <img
-                    src={owner.portraitPath}
+                    src={assetUrl(owner.portraitPath)}
                     alt={owner.portraitAlt}
                     width={1254}
                     height={1254}

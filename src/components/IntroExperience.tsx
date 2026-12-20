@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollPhase } from '../utils/scrollMath';
+import { assetUrl } from '../utils/assetUrl';
 import { MapleLeaves } from './MapleLeaves';
 
 interface IntroExperienceProps {
@@ -24,11 +25,11 @@ const SCROLL_CENTER_X = CROP_X + CROP_W / 2; // 819
 const SCROLL_CENTER_Y = CROP_Y + CROP_H / 2; // 518
 const SCROLL_ASPECT = CROP_W / CROP_H; // ~3.7088
 
-const ASSET_NARUTO_CLEAN = '/assets/intro/naruto-clean-bg.jpg';
-const ASSET_SCROLL_FULL = '/assets/intro/scroll-full.png';
-const ASSET_SCROLL_BODY = '/assets/intro/scroll-body.png';
-const ASSET_SCROLL_STRAP = '/assets/intro/scroll-strap.png';
-const ASSET_SCROLL_BUCKLE = '/assets/intro/scroll-buckle.png';
+const ASSET_NARUTO_CLEAN = assetUrl('/assets/intro/naruto-clean-bg.jpg');
+const ASSET_SCROLL_FULL = assetUrl('/assets/intro/scroll-full.png');
+const ASSET_SCROLL_BODY = assetUrl('/assets/intro/scroll-body.png');
+const ASSET_SCROLL_STRAP = assetUrl('/assets/intro/scroll-strap.png');
+const ASSET_SCROLL_BUCKLE = assetUrl('/assets/intro/scroll-buckle.png');
 
 interface LayoutMetrics {
   vw: number;
@@ -189,13 +190,13 @@ export const IntroExperience: React.FC<IntroExperienceProps> = ({
   // Preload all extracted scroll assets + reconstructed background + target landscape immediately
   useEffect(() => {
     const urls = [
-      introBackdropPath,
+      assetUrl(introBackdropPath),
       ASSET_NARUTO_CLEAN,
       ASSET_SCROLL_FULL,
       ASSET_SCROLL_BODY,
       ASSET_SCROLL_STRAP,
       ASSET_SCROLL_BUCKLE,
-      landscapeImagePath,
+      assetUrl(landscapeImagePath),
     ];
     urls.forEach((src) => {
       const img = new Image();
@@ -781,7 +782,7 @@ export const IntroExperience: React.FC<IntroExperienceProps> = ({
         >
           <img
             ref={revealImgRef}
-            src={landscapeImagePath}
+            src={assetUrl(landscapeImagePath)}
             alt="Japanese landscape with Mount Fuji and orange sun revealed from the scroll"
             className="w-full h-full object-cover object-center select-none"
             draggable={false}
@@ -810,7 +811,7 @@ export const IntroExperience: React.FC<IntroExperienceProps> = ({
       {/* Exact untouched uploaded landing image — guarantees 100% identical initial frame & zero visual jump on click */}
       <img
         ref={exactLandingRef}
-        src={introBackdropPath}
+        src={assetUrl(introBackdropPath)}
         alt="Vaibhav Verma — Scroll of Exploration"
         className="pointer-events-none fixed z-[12] select-none max-w-none"
         data-testid="intro-exact-landing"

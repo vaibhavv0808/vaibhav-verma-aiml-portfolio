@@ -14,6 +14,7 @@ import {
   ZoomOut,
 } from 'lucide-react';
 import { CredentialItem } from '../data/portfolioData';
+import { assetUrl } from '../utils/assetUrl';
 
 interface CredentialScrollViewerProps {
   items: CredentialItem[];
@@ -297,7 +298,7 @@ export const CredentialScrollViewer: React.FC<CredentialScrollViewerProps> = ({
             >
               {current.imagePath ? (
                 <img
-                  src={current.imagePath}
+                  src={assetUrl(current.imagePath)}
                   alt={current.imageAlt || current.title}
                   referrerPolicy="no-referrer"
                   style={{ transform: `scale(${zoom})` }}

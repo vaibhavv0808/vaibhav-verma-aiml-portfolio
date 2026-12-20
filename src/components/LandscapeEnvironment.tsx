@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { assetUrl } from '../utils/assetUrl';
 import { MapleLeaves } from './MapleLeaves';
 
 interface LandscapeEnvironmentProps {
@@ -58,7 +59,7 @@ export const LandscapeEnvironment: React.FC<LandscapeEnvironmentProps> = ({
         }}
       >
         <img
-          src={landscapeImagePath}
+          src={assetUrl(landscapeImagePath)}
           alt=""
           className="w-full h-full object-cover object-[62%_42%] select-none"
           draggable={false}
